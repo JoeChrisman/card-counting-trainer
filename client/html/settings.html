@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="css/settings.css">
+    </head>
+    <body>
+        <h1>Settings</h1>
+
+        <div id="action-block">
+            <button class="action" id="save">Save and exit</button>
+            <button class="action" id="reset">Reset to defaults</button>
+            <button class="action" id="cancel">Cancel</button>
+        </div>
+
+        <div id="settings-block">
+            <div class="field">
+                <span>Number of players</span>
+                <div class="field-input">
+                    <input type="range" id="numPlayers" min="1" max="6">
+                    <span class="display" id="numPlayersDisplay"></span>
+                </div>
+            </div>
+
+            <div class="field">
+                <span>Number of decks</span>
+                <div class="field-input">
+                    <input type="range" id="numDecks" min="1" max="12">
+                    <span class="display" id="numDecksDisplay"></span>
+                </div>
+            </div>
+
+            <div class="field">
+                <span>Deck penetration</span>
+                <div class="field-input">
+                    <input type="range" id="deckPenetration" min="1" max="100">
+                    <span class="display" id="deckPenetrationDisplay"></span>
+                </div>
+            </div>
+
+            <div class="field">
+                <span>Dealing speed</span>
+                <div class="field-input">
+                    <input type="range" id="dealingSpeed" min="1" max="100">
+                    <span class="display" id="dealingSpeedDisplay"></span>
+                </div>
+            </div>
+
+            <div class="field">
+                <span>Collection speed</span>
+                <div class="field-input">
+                    <input type="range" id="collectionSpeed" min="1" max="100">
+                    <span class="display" id="collectionSpeedDisplay"></span>
+                </div>
+            </div>
+
+            <div class="field">
+                <span>Betting speed</span>
+                <div class="field-input">
+                    <input type="range" id="bettingSpeed" min="1" max="100">
+                    <span class="display" id="bettingSpeedDisplay"></span>
+                </div>
+            </div>
+
+            <div class="field">
+                <span>Starting bankroll</span>
+                <div class="field-input">
+                    <input type="range" id="startingMoney" step="100" min="200" max="50000">
+                    <span class="display" id="startingMoneyDisplay"></span>
+                </div>
+            </div>
+
+            <div class="field">
+                <span>Dealer hits soft 17</span>
+                <button class="toggle" id="isHitSoft17">
+            </div>
+        </div>
+        <script type="module" src="js/settings.js"></script>
+    </body>
+</html>
